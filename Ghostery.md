@@ -1,0 +1,1 @@
+Ghostery detects and blocks tracking technologies to speed up page loads, eliminate clutter, and protect your data. -https://www.ghostery.com/
