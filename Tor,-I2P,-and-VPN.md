@@ -1,0 +1,1 @@
+One of the goals is to let your access websites only accessible through Tor or I2P, and to allow you to send all traffic on the browser through Tor, I2P, and the VPN, when turned on.
